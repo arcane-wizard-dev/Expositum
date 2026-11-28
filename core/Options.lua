@@ -76,6 +76,9 @@ function Options:Initialize()
 		}
 	})
 
+	-- Debug History
+	AWL.Settings:AddDebugHistoryButton(layout, addonName)
+
 	layout:AddInitializer(CreateSettingsListSectionHeaderInitializer(L["options.tooltip"]))
 	local _, isDisplayExpanded = AWL.Settings:AddExpandableHeader(layout, L["options.tooltip.section.display"])
 
