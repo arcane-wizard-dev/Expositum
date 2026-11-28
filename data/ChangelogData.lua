@@ -12,6 +12,14 @@ EXT.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: View and copy the last 250 debug messages from the addon settings, even after a reload or logout",
+			"Requires Arcane Wizard: Library revision 9 or later"
+		}
+	},
+	{
+		version = "v2.45",
+		date = "2026-11-25",
+		entries = {
 			"Added: In-game help answers common questions and explains each chat command. Open it from the addon settings or type the addon's slash command followed by 'help'",
 			"Requires Arcane Wizard: Library revision 8 or later"
 		}
@@ -80,15 +88,6 @@ EXT.CHANGELOG = {
 		date = "2026-11-01",
 		entries = {
 			"Changed: The TOC now excludes only Talebound by game type"
-		}
-	},
-	{
-		version = "v2.36",
-		date = "2026-11-01",
-		entries = {
-			"Changed: Clarified labels and tooltips in the options menu",
-			"Changed: Limited loading to Retail, Forever, and Classic",
-			"Updated: deDE, enUS localizations"
 		}
 	}
 	-- END GENERATED CHANGELOG
