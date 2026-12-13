@@ -20,6 +20,12 @@ L["help.faq.stack-size.question"] = "What does \"Max. Stack Size\" mean in a too
 L["help.faq.stack-size.answer"] = "It is the number of copies of an item that fit in one stack. \"Hide Stack Size 1\" hides this line for items that do not stack."
 L["help.faq.expansion.question"] = "Can the tooltip show an expansion's full name?"
 L["help.faq.expansion.answer"] = "Yes. With \"Show Expansion\" enabled, \"Expansion Display\" can show the badge, the full name, or both."
+L["help.faq.missing-details.question"] = "Why are some details missing from an item tooltip?"
+L["help.faq.missing-details.answer"] = "The available details depend on the item and the game version. Some details may also be missing while WoW loads the item data."
+L["help.faq.item-id.question"] = "What is an item ID?"
+L["help.faq.item-id.answer"] = "An item ID is the number WoW uses to identify an item. It can help locate the item in external databases."
+L["help.faq.layout.question"] = "What is the difference between \"Two Columns\" and \"Left-Aligned\"?"
+L["help.faq.layout.answer"] = "\"Two Columns\" places labels on the left and values on the right. \"Left-Aligned\" places each value directly after its label."
 
 -- Options
 

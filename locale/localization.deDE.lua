@@ -12,6 +12,12 @@ L["help.faq.stack-size.question"] = "Was bedeutet „Max. Stapelgröße“ im To
 L["help.faq.stack-size.answer"] = "Die Zahl gibt an, wie viele Exemplare des Gegenstands in einen Stapel passen. Mit „Stapelgröße 1 ausblenden“ entfällt diese Zeile bei Gegenständen, die sich nicht stapeln lassen."
 L["help.faq.expansion.question"] = "Kann die Erweiterung als ausgeschriebener Name erscheinen?"
 L["help.faq.expansion.answer"] = "Ja. Wenn „Erweiterung anzeigen“ eingeschaltet ist, lässt sich unter „Erweiterungsanzeige“ zwischen Kürzel, ausgeschriebenem Namen und beidem wählen."
+L["help.faq.missing-details.question"] = "Warum fehlen bei manchen Gegenständen einzelne Informationen?"
+L["help.faq.missing-details.answer"] = "Welche Angaben verfügbar sind, hängt vom Gegenstand und der Spielversion ab. Solange WoW die Gegenstandsdaten noch lädt, können einzelne Angaben fehlen."
+L["help.faq.item-id.question"] = "Was ist eine Gegenstands-ID?"
+L["help.faq.item-id.answer"] = "Die Gegenstands-ID ist eine Nummer, mit der WoW einen Gegenstand identifiziert. Sie erleichtert die Suche nach dem Gegenstand in externen Datenbanken."
+L["help.faq.layout.question"] = "Was ist der Unterschied zwischen „Zweispaltig“ und „Linksbündig“?"
+L["help.faq.layout.answer"] = "Bei „Zweispaltig“ stehen die Bezeichnungen links und die Werte rechts. Bei „Linksbündig“ folgt der Wert direkt auf die Bezeichnung."
 
 -- Options
 

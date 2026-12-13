@@ -42,8 +42,16 @@ end
 
 function Utils.OpenHelp()
 	AWL.Frames:OpenSlashHelp(addonName, {SLASH_Expositum1, SLASH_Expositum2}, nil, {
-		{question = L["help.faq.stack-size.question"], answer = L["help.faq.stack-size.answer"]},
-		{question = L["help.faq.expansion.question"], answer = L["help.faq.expansion.answer"], available = AWL.GAME_TYPE_RETAIL}
+		{id = "EXT-001", question = L["help.faq.stack-size.question"], answer = L["help.faq.stack-size.answer"]},
+		{
+			id = "EXT-002",
+			question = L["help.faq.expansion.question"],
+			answer = L["help.faq.expansion.answer"],
+			available = AWL.GAME_TYPE_RETAIL
+		},
+		{id = "EXT-003", question = L["help.faq.missing-details.question"], answer = L["help.faq.missing-details.answer"]},
+		{id = "EXT-004", question = L["help.faq.item-id.question"], answer = L["help.faq.item-id.answer"]},
+		{id = "EXT-005", question = L["help.faq.layout.question"], answer = L["help.faq.layout.answer"]}
 	})
 end
 
