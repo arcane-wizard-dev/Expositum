@@ -12,6 +12,13 @@ EXT.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: TOC version for patch 1.60.2 [forever]"
+		}
+	},
+	{
+		version = "v2.50",
+		date = "2026-12-17",
+		entries = {
 			"Added: TOC version for patch 12.2.0 [retail]"
 		}
 	},
@@ -76,14 +83,6 @@ EXT.CHANGELOG = {
 			"Changed: Reworked the options menu to prevent errors in Blizzard's settings and added a button to restore default values",
 			"Removed: Addon options from Blizzard's settings search",
 			"Requires Arcane Wizard: Library revision 5 or later"
-		}
-	},
-	{
-		version = "v2.41",
-		date = "2026-11-08",
-		entries = {
-			"Changed: Item tooltips skip repeated data lookups once all enabled details are filled",
-			"Minor code adjustments"
 		}
 	}
 	-- END GENERATED CHANGELOG
