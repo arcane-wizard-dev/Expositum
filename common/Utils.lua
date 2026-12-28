@@ -41,7 +41,11 @@ function Utils:PrintDebugAdvanced(msg, ...)
 end
 
 function Utils.OpenHelp()
-	AWL.Frames:OpenSlashHelp(addonName, {SLASH_Expositum1, SLASH_Expositum2}, nil, {
+	AWL.Frames:OpenSlashHelp(addonName, {SLASH_Expositum1, SLASH_Expositum2}, {
+		{name = "log"},
+		{name = "version"},
+		{name = "profile"}
+	}, {
 		{id = "EXT-001", question = L["help.faq.stack-size.question"], answer = L["help.faq.stack-size.answer"]},
 		{
 			id = "EXT-002",

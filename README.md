@@ -49,6 +49,9 @@ To manage the addon, type the following commands in chat and press Enter:
 * Type `/ext` or `/expositum` to access the addon options menu.
 * Type `/ext help` or `/expositum help` to see the available chat commands and answers to frequently asked questions.
 * Type `/ext changelog` or `/expositum changelog` to open the changelog.
+* Type `/ext log` or `/expositum log` to open the debug history.
+* Type `/ext version` or `/expositum version` to see the addon, library, and game versions in chat.
+* Type `/ext profile` or `/expositum profile` to see whether the current character uses the account profile or a character profile.
 
 ## Bugs & Feedback
 
