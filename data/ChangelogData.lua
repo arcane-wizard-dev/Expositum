@@ -12,6 +12,14 @@ EXT.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: Chat commands to open the debug history (log), show version information (version), and check the active profile (profile)",
+			"Requires Arcane Wizard: Library revision 11 or later"
+		}
+	},
+	{
+		version = "v2.51",
+		date = "2026-12-23",
+		entries = {
 			"Added: TOC version for patch 1.60.2 [forever]"
 		}
 	},
@@ -73,16 +81,6 @@ EXT.CHANGELOG = {
 		date = "2026-11-14",
 		entries = {
 			"Minor code adjustments"
-		}
-	},
-	{
-		version = "v2.42",
-		date = "2026-11-10",
-		entries = {
-			"Changed: The Blank Lines option now lets you choose a blank line before or after the additional item information, or on both sides",
-			"Changed: Reworked the options menu to prevent errors in Blizzard's settings and added a button to restore default values",
-			"Removed: Addon options from Blizzard's settings search",
-			"Requires Arcane Wizard: Library revision 5 or later"
 		}
 	}
 	-- END GENERATED CHANGELOG
